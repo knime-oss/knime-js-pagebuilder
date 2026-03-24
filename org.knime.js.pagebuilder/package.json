@@ -30,7 +30,7 @@
   "license": "UNLICENSED",
   "author": "KNIME AG, Zurich, Switzerland",
   "dependencies": {
-    "@knime/components": "1.25.3",
+    "@knime/components": "1.25.5",
     "@knime/styles": "1.4.0",
     "@knime/ui-extension-renderer": "2.0.35",
     "@knime/ui-extension-service": "2.2.0",
@@ -40,7 +40,7 @@
     "date-fns-tz": "2.0.0",
     "filesize": "^10.0.6",
     "iframe-resizer": "4.3.9",
-    "lodash-es": "4.17.21",
+    "lodash-es": "4.17.23",
     "mime": "4.0.1",
     "uuid": "11.0.2",
     "vue": "3.4.21",
@@ -77,6 +77,12 @@
     "vite-svg-loader": "5.1.0",
     "vitest": "1.4.0",
     "vue-tsc": "2.0.28"
+  },
+  "overrides": {
+    "postcss-url": {
+      "minimatch": "3.1.5"
+    },
+    "lodash-es": "4.17.23"
   },
   "engines": {
     "node": "22.x"
