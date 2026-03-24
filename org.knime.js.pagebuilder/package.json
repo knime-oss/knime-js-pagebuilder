@@ -30,7 +30,7 @@
   "license": "UNLICENSED",
   "author": "KNIME AG, Zurich, Switzerland",
   "dependencies": {
-    "@knime/components": "1.38.4",
+    "@knime/components": "1.38.9",
     "@knime/kds-styles": "0.0.5",
     "@knime/styles": "1.14.0",
     "@knime/ui-extension-renderer": "2.3.17",
@@ -41,12 +41,18 @@
     "date-fns-tz": "2.0.0",
     "filesize": "^10.0.6",
     "iframe-resizer": "4.3.9",
-    "lodash-es": "4.17.21",
+    "lodash-es": "4.17.23",
     "mime": "4.0.1",
     "uuid": "11.0.2",
     "vue": "3.5.18",
     "vue-slider-component": "4.1.0-beta.7",
     "vuex": "4.1.0"
+  },
+  "overrides": {
+    "postcss-url": {
+      "minimatch": "3.1.5"
+    },
+    "lodash-es": "4.17.23"
   },
   "devDependencies": {
     "@cyclonedx/cyclonedx-npm": "1.16.1",
