@@ -1,4 +1,4 @@
-import { isIconExisting } from "@knime/utils";
+import { isFileTypeIconExisting } from "@knime/components";
 
 import { getFileExtension, getNameFromPath } from "./fileUtils";
 
@@ -129,5 +129,5 @@ checkDefaultPaths = (defaultPaths, treeItem) => {
  */
 getIcon = (fileEnding) => {
   let candidate = `${fileEnding}Icon`;
-  return isIconExisting(candidate) ? candidate : "fileIcon";
+  return isFileTypeIconExisting(candidate) ? candidate : "fileIcon";
 };

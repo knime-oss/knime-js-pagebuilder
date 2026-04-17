@@ -1,1 +1,1 @@
-cd org.knime.js.pagebuilder && npx lint-staged
+cd org.knime.js.pagebuilder && pnpm dlx lint-staged

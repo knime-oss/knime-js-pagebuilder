@@ -1,9 +1,9 @@
 <script>
+import { fileTypeIcons } from "@knime/components";
 import arrowNextIcon from "@knime/styles/img/icons/arrow-next.svg";
 import itemIcon from "@knime/styles/img/icons/file-question.svg";
 import fileIcon from "@knime/styles/img/icons/file-text.svg";
 import folderIcon from "@knime/styles/img/icons/folder.svg";
-import { icons } from "@knime/utils";
 
 const TREE_OPEN_TRANSITION_TIME = 300; // ms
 
@@ -19,7 +19,7 @@ export default {
     folderIcon,
     fileIcon,
     arrowNextIcon,
-    ...icons,
+    ...fileTypeIcons,
   },
   props: {
     data: {
