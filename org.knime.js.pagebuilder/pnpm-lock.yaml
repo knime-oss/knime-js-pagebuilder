@@ -21,8 +21,8 @@ importers:
   .:
     dependencies:
       '@knime/components':
-        specifier: 1.46.3
-        version: 1.46.3(@fontsource/roboto-mono@5.2.8)(@fontsource/roboto@5.2.10)(@popperjs/core@2.11.8)(consola@3.2.3)(focus-trap@7.8.0)(vue@3.5.18(typescript@5.8.3))
+        specifier: 1.46.5
+        version: 1.46.5(@fontsource/roboto-mono@5.2.8)(@fontsource/roboto@5.2.10)(@popperjs/core@2.11.8)(consola@3.2.3)(focus-trap@7.8.0)(vue@3.5.18(typescript@5.8.3))
       '@knime/kds-styles':
         specifier: 0.23.2
         version: 0.23.2
@@ -30,11 +30,11 @@ importers:
         specifier: 1.15.1
         version: 1.15.1(@fontsource/roboto-mono@5.2.8)(@fontsource/roboto@5.2.10)
       '@knime/ui-extension-renderer':
-        specifier: 2.5.11
-        version: 2.5.11(@fontsource/roboto-mono@5.2.8)(@fontsource/roboto@5.2.10)(@popperjs/core@2.11.8)(consola@3.2.3)(focus-trap@7.8.0)(vue@3.5.18(typescript@5.8.3))
+        specifier: 2.5.18
+        version: 2.5.18(@fontsource/roboto-mono@5.2.8)(@fontsource/roboto@5.2.10)(@popperjs/core@2.11.8)(consola@3.2.3)(focus-trap@7.8.0)(vue@3.5.18(typescript@5.8.3))
       '@knime/ui-extension-service':
-        specifier: 2.7.2
-        version: 2.7.2
+        specifier: 2.8.0
+        version: 2.8.0
       '@knime/utils':
         specifier: 1.11.0
         version: 1.11.0(consola@3.2.3)
@@ -911,15 +911,8 @@ packages:
   '@keyv/serialize@1.1.1':
     resolution: {integrity: sha512-dXn3FZhPv0US+7dtJsIi2R+c7qWYiReoEh5zUntWCf4oSpMNib8FDhSoed6m3QyZdx5hK7iLFkYk3rNxwt8vTA==}
 
-  '@knime/components@1.45.9':
-    resolution: {integrity: sha512-0woggG2GBPx0KI7C3D5rC7/4tZIQAKrEjlgpjtQB04nSnlfUmeLA369U9ua6K+Qt6SztwaEPc0DonNZ8CakLYQ==}
-    engines: {node: '>=22 <25'}
-    peerDependencies:
-      consola: 3.x
-      vue: ~3.5.0
-
-  '@knime/components@1.46.3':
-    resolution: {integrity: sha512-Qo0VKrMwX5SXWb8qWbdOm8OrwWGJrzfn4p9tHvCZz/uHBDG5TAFlu7kkmTJ9SiJRyTWmU/NdGuhrPgstxSSVEQ==}
+  '@knime/components@1.46.5':
+    resolution: {integrity: sha512-Q+FA9v5hUjiQ2CjmpcHhz55Zbhx9/RiNbD0U++ckOjLX2e6hFHM6UZYUNXXsfAekedfaa2kLoz+fq49iuPhDWQ==}
     engines: {node: '>=22 <25'}
     peerDependencies:
       consola: 3.x
@@ -945,13 +938,6 @@ packages:
     peerDependencies:
       consola: 3.x
 
-  '@knime/styles@1.15.0':
-    resolution: {integrity: sha512-JaadzPDTXBS0hHZk7S7Wa5YPzBj9fewytdhr7kWfXKXaSzKJI0LZLCDMDlS31tvfLcmi3o2CnfPxwgDTt2S9vA==}
-    engines: {node: '>=22 <25'}
-    peerDependencies:
-      '@fontsource/roboto': 5.x
-      '@fontsource/roboto-mono': 5.x
-
   '@knime/styles@1.15.1':
     resolution: {integrity: sha512-HVh6Mdc7hZGgUpA7FJsVVnNTKRK4q8DOc6etS/hhgSSxWSOPyhIynbGXrpAVKQ9UNUjqe3fl/cg9PIPq12pjCQ==}
     engines: {node: '>=22 <25'}
@@ -959,22 +945,16 @@ packages:
       '@fontsource/roboto': 5.x
       '@fontsource/roboto-mono': 5.x
 
-  '@knime/ui-extension-renderer@2.5.11':
-    resolution: {integrity: sha512-LWxw1kZrFwcRD/Cv1so6JOUB6WPx2zRuGzQHegw9upIRxbNAoiYqZR0/iCVXY6/mEPH18HGjjZpVQlvHoVbeoA==}
+  '@knime/ui-extension-renderer@2.5.18':
+    resolution: {integrity: sha512-gtYF5aWTSvJc+k6IIMhT2c6nqwJwqAorS0kxu0JaFa11/Tsf1Bh9gZCGT42e9ZbG4AMZWCw0LnQZHfOWLCsRGA==}
     engines: {node: '>=22 <25'}
     peerDependencies:
       consola: 3.x
       vue: ~3.5.0
 
-  '@knime/ui-extension-service@2.7.2':
-    resolution: {integrity: sha512-I97CfLMs8Sr4jXPg6R0+BaAu/TbcOtncvRKdCKDD6vN4nzshkajyREOxC8IG4LbTsqvtuSznD9Kf873HWYOveg==}
+  '@knime/ui-extension-service@2.8.0':
+    resolution: {integrity: sha512-r/2wx1TxAEoo38OHQmddLlL40zJ8y8+/3RDU96rif9jDPBBpPBE7JYuS2mtKomoJ7tyN2EOiqL1LOaukI9HBYg==}
     engines: {node: '>=22 <25'}
-
-  '@knime/utils@1.10.1':
-    resolution: {integrity: sha512-yyqB5EO6sQpFVfIXk3K/eMCkBR0eBjYhlLDkARC5Tq+oGBC8WKqjSW2x1BM14hdVBUc5rIQCLQOgaSAzVhVz4w==}
-    engines: {node: '>=22 <25'}
-    peerDependencies:
-      consola: 3.x
 
   '@knime/utils@1.11.0':
     resolution: {integrity: sha512-jbts/nEL8deQQA9XqBHuwsayi8vwsvSMdAxw0bTitHSS/jtaBWYh/hYjsKzNrJV5udEO/9pnQhDhVZ9biMpHqg==}
@@ -4426,8 +4406,8 @@ packages:
     resolution: {integrity: sha512-XQegIaBTVUjSHliKqcnFqYypAd4S+WCYt5NIeRs6w/UAry7z8Y9j5ZwRRL4kzq9U3sD6v+85er9FvkEaBpji2w==}
     hasBin: true
 
-  v-calendar@https://codeload.github.com/knime/v-calendar/tar.gz/048477f:
-    resolution: {tarball: https://codeload.github.com/knime/v-calendar/tar.gz/048477f}
+  v-calendar@https://codeload.github.com/knime-oss/v-calendar/tar.gz/048477f:
+    resolution: {tarball: https://codeload.github.com/knime-oss/v-calendar/tar.gz/048477f}
     version: 3.1.2
     peerDependencies:
       '@popperjs/core': ^2.0.0
@@ -5382,38 +5362,7 @@ snapshots:
 
   '@keyv/serialize@1.1.1': {}
 
-  '@knime/components@1.45.9(@fontsource/roboto-mono@5.2.8)(@fontsource/roboto@5.2.10)(@popperjs/core@2.11.8)(consola@3.2.3)(focus-trap@7.8.0)(vue@3.5.18(typescript@5.8.3))':
-    dependencies:
-      '@floating-ui/vue': 1.1.8(vue@3.5.18(typescript@5.8.3))
-      '@knime/styles': 1.15.0(@fontsource/roboto-mono@5.2.8)(@fontsource/roboto@5.2.10)
-      '@knime/utils': 1.10.1(consola@3.2.3)
-      '@knime/vue-headless-virtual-scroller': 0.1.3(vue@3.5.18(typescript@5.8.3))
-      '@vueuse/components': 13.8.0(vue@3.5.18(typescript@5.8.3))
-      '@vueuse/core': 13.8.0(vue@3.5.18(typescript@5.8.3))
-      '@vueuse/shared': 13.8.0(vue@3.5.18(typescript@5.8.3))
-      color-hash: 2.0.2
-      consola: 3.2.3
-      date-fns: 2.30.0
-      date-fns-tz: 2.0.0(date-fns@2.30.0)
-      filesize: 10.0.6
-      focus-trap-vue: 4.0.2(focus-trap@7.8.0)(vue@3.5.18(typescript@5.8.3))
-      lodash-es: 4.18.1
-      motion: 12.34.5
-      typescript: 5.9.3
-      uuid: 13.0.0
-      v-calendar: https://codeload.github.com/knime/v-calendar/tar.gz/048477f(@popperjs/core@2.11.8)(vue@3.5.18(typescript@5.8.3))
-      vue: 3.5.18(typescript@5.8.3)
-    transitivePeerDependencies:
-      - '@emotion/is-prop-valid'
-      - '@fontsource/roboto'
-      - '@fontsource/roboto-mono'
-      - '@popperjs/core'
-      - '@vue/composition-api'
-      - focus-trap
-      - react
-      - react-dom
-
-  '@knime/components@1.46.3(@fontsource/roboto-mono@5.2.8)(@fontsource/roboto@5.2.10)(@popperjs/core@2.11.8)(consola@3.2.3)(focus-trap@7.8.0)(vue@3.5.18(typescript@5.8.3))':
+  '@knime/components@1.46.5(@fontsource/roboto-mono@5.2.8)(@fontsource/roboto@5.2.10)(@popperjs/core@2.11.8)(consola@3.2.3)(focus-trap@7.8.0)(vue@3.5.18(typescript@5.8.3))':
     dependencies:
       '@floating-ui/vue': 1.1.8(vue@3.5.18(typescript@5.8.3))
       '@knime/styles': 1.15.1(@fontsource/roboto-mono@5.2.8)(@fontsource/roboto@5.2.10)
@@ -5432,7 +5381,7 @@ snapshots:
       motion: 12.34.5
       typescript: 5.9.3
       uuid: 13.0.0
-      v-calendar: https://codeload.github.com/knime/v-calendar/tar.gz/048477f(@popperjs/core@2.11.8)(vue@3.5.18(typescript@5.8.3))
+      v-calendar: https://codeload.github.com/knime-oss/v-calendar/tar.gz/048477f(@popperjs/core@2.11.8)(vue@3.5.18(typescript@5.8.3))
       vue: 3.5.18(typescript@5.8.3)
     transitivePeerDependencies:
       - '@emotion/is-prop-valid'
@@ -5490,17 +5439,6 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  '@knime/styles@1.15.0(@fontsource/roboto-mono@5.2.8)(@fontsource/roboto@5.2.10)':
-    dependencies:
-      '@fontsource/roboto': 5.2.10
-      '@fontsource/roboto-mono': 5.2.8
-      modern-normalize: 2.0.0
-      postcss: 8.5.6
-      postcss-import: 16.1.0(postcss@8.5.6)
-      postcss-mixins: 11.0.1(postcss@8.5.6)
-      postcss-preset-env: 10.0.5(postcss@8.5.6)
-      postcss-url: 10.1.3(postcss@8.5.6)
-
   '@knime/styles@1.15.1(@fontsource/roboto-mono@5.2.8)(@fontsource/roboto@5.2.10)':
     dependencies:
       '@fontsource/roboto': 5.2.10
@@ -5512,10 +5450,10 @@ snapshots:
       postcss-preset-env: 10.0.5(postcss@8.5.6)
       postcss-url: 10.1.3(postcss@8.5.6)
 
-  '@knime/ui-extension-renderer@2.5.11(@fontsource/roboto-mono@5.2.8)(@fontsource/roboto@5.2.10)(@popperjs/core@2.11.8)(consola@3.2.3)(focus-trap@7.8.0)(vue@3.5.18(typescript@5.8.3))':
+  '@knime/ui-extension-renderer@2.5.18(@fontsource/roboto-mono@5.2.8)(@fontsource/roboto@5.2.10)(@popperjs/core@2.11.8)(consola@3.2.3)(focus-trap@7.8.0)(vue@3.5.18(typescript@5.8.3))':
     dependencies:
-      '@knime/components': 1.45.9(@fontsource/roboto-mono@5.2.8)(@fontsource/roboto@5.2.10)(@popperjs/core@2.11.8)(consola@3.2.3)(focus-trap@7.8.0)(vue@3.5.18(typescript@5.8.3))
-      '@knime/styles': 1.15.0(@fontsource/roboto-mono@5.2.8)(@fontsource/roboto@5.2.10)
+      '@knime/components': 1.46.5(@fontsource/roboto-mono@5.2.8)(@fontsource/roboto@5.2.10)(@popperjs/core@2.11.8)(consola@3.2.3)(focus-trap@7.8.0)(vue@3.5.18(typescript@5.8.3))
+      '@knime/styles': 1.15.1(@fontsource/roboto-mono@5.2.8)(@fontsource/roboto@5.2.10)
       '@vueuse/shared': 13.8.0(vue@3.5.18(typescript@5.8.3))
       consola: 3.2.3
       vue: 3.5.18(typescript@5.8.3)
@@ -5529,18 +5467,10 @@ snapshots:
       - react
       - react-dom
 
-  '@knime/ui-extension-service@2.7.2':
+  '@knime/ui-extension-service@2.8.0':
     dependencies:
       color-convert: 2.0.1
       uuid: 13.0.0
-
-  '@knime/utils@1.10.1(consola@3.2.3)':
-    dependencies:
-      consola: 3.2.3
-      date-fns: 2.30.0
-      date-fns-tz: 2.0.0(date-fns@2.30.0)
-      dompurify: 3.4.0
-      filesize: 10.0.6
 
   '@knime/utils@1.11.0(consola@3.2.3)':
     dependencies:
@@ -9526,7 +9456,7 @@ snapshots:
 
   uuid@13.0.0: {}
 
-  v-calendar@https://codeload.github.com/knime/v-calendar/tar.gz/048477f(@popperjs/core@2.11.8)(vue@3.5.18(typescript@5.8.3)):
+  v-calendar@https://codeload.github.com/knime-oss/v-calendar/tar.gz/048477f(@popperjs/core@2.11.8)(vue@3.5.18(typescript@5.8.3)):
     dependencies:
       '@popperjs/core': 2.11.8
       '@types/lodash': 4.17.24
