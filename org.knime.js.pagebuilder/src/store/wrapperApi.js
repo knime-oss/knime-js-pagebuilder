@@ -375,12 +375,15 @@ export const actions = {
 
 export const getters = {
   // In local environments (AP), resource locations are defined by the 'baseUrl' and the relative resource path.
+  // When baseUrl is null (e.g. in distributed/headless mode where the browser service fetches resources from
+  // the executor that served apWrapper.html), fall back to window.location.origin so the path resolves correctly.
   uiExtResourceLocation:
     () =>
     ({ resourceInfo } = {}) => {
       if (resourceInfo?.debugUrl) {
         return resourceInfo?.debugUrl;
       }
-      return resourceInfo?.baseUrl + resourceInfo?.path;
+      const base = resourceInfo?.baseUrl ?? `${window.location.origin}/`;
+      return base + resourceInfo?.path;
     },
 };

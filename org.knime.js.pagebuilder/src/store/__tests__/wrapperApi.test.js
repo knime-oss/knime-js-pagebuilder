@@ -593,5 +593,33 @@ describe("wrapper API store", () => {
         }),
       ).toBe(debugUrl);
     });
+
+    it("falls back to window.location.origin when baseUrl is null/undefined", () => {
+      const store = getMockStore();
+      const path = "path";
+      const expectedBase = `${window.location.origin}/`;
+
+      // baseUrl explicitly null (distributed/headless mode)
+      expect(
+        store.getters.uiExtResourceLocation({
+          resourceInfo: { baseUrl: null, path },
+        }),
+      ).toBe(expectedBase + path);
+
+      // baseUrl undefined (omitted)
+      expect(
+        store.getters.uiExtResourceLocation({
+          resourceInfo: { path },
+        }),
+      ).toBe(expectedBase + path);
+
+      // debugUrl still takes precedence over the fallback
+      const debugUrl = "test-debug-url";
+      expect(
+        store.getters.uiExtResourceLocation({
+          resourceInfo: { debugUrl, baseUrl: null, path },
+        }),
+      ).toBe(debugUrl);
+    });
   });
 });
